@@ -1,0 +1,358 @@
+:root{
+  --bg:#fafaf7;
+  --ink:#111;
+  --accent:#c08457;
+}
+
+/* ================= BODY ================= */
+body{
+  font-family:'Inter',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:#fff;
+  margin:0;
+  padding:0;
+  line-height:1.5;
+}
+
+/* ================= TOPBAR ================= */
+.topbar{
+  background:#111;
+  color:#fff;
+  padding:10px 0;
+  text-align:center;
+}
+
+.topbar a{
+  text-decoration:underline;
+  color:#fff;
+}
+
+/* ================= NAVBAR ================= */
+.navbar-brand{
+  letter-spacing:.2em;
+  font-size:1.1rem;
+  font-weight:700;
+}
+
+.brand-dot{
+  display:inline-block;
+  width:10px;
+  height:10px;
+  border-radius:50%;
+  background:var(--accent);
+  margin-right:8px;
+  vertical-align:middle;
+}
+
+.nav-link{
+  font-weight:500;
+  color:#222;
+  text-decoration:none;
+  padding-bottom:4px;
+}
+
+.nav-link.active{
+  color:#000;
+  border-bottom:2px solid #000;
+}
+
+/* ================= TEXT STYLES ================= */
+.eyebrow{
+  text-transform:uppercase;
+  letter-spacing:.25em;
+  font-size:.75rem;
+  color:var(--accent);
+  font-weight:600;
+}
+
+.accent{
+  color:var(--accent);
+  font-style:italic;
+  font-family:'Playfair Display',Georgia,serif;
+}
+
+/* ================= HERO SECTION ================= */
+.hero{
+  background:var(--bg);
+  padding:5rem 0;
+  overflow:hidden;
+}
+
+.hero h1{
+  font-family:'Playfair Display',Georgia,serif;
+  letter-spacing:-.02em;
+}
+
+.hero-img{
+  position:relative;
+}
+
+.hero-badge{
+  position:absolute;
+  bottom:24px;
+  left:-24px;
+  background:#fff;
+  padding:14px 22px;
+  border-radius:14px;
+  box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+/* ================= CATEGORY CARDS ================= */
+.cat-card{
+  display:block;
+  height:300px;
+  border-radius:18px;
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  overflow:hidden;
+  color:#fff;
+  text-decoration:none;
+  transition:transform .4s;
+}
+
+.cat-card:hover{
+  transform:scale(1.02);
+}
+
+.cat-overlay{
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+    180deg,
+    transparent 40%,
+    rgba(0,0,0,.7)
+  );
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-end;
+  padding:24px;
+  color:#fff;
+}
+
+.cat-overlay h3{
+  font-family:'Playfair Display',Georgia,serif;
+  font-weight:700;
+  margin:0;
+}
+
+.cat-overlay span{
+  opacity:.8;
+  font-size:.85rem;
+}
+
+/* ================= PRODUCT CARD ================= */
+.product-card{
+  border:none;
+  background:transparent;
+  transition:transform .3s;
+}
+
+.product-card:hover{
+  transform:translateY(-4px);
+}
+
+.product-card .img-wrap{
+  position:relative;
+  overflow:hidden;
+  border-radius:14px;
+  aspect-ratio:1/1;
+  background:#f3f1ec;
+}
+
+.product-card .img-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .6s;
+}
+
+.product-card:hover .img-wrap img{
+  transform:scale(1.06);
+}
+
+.product-card .quick{
+  position:absolute;
+  bottom:10px;
+  left:10px;
+  right:10px;
+  opacity:0;
+  transition:opacity .3s;
+}
+
+.product-card:hover .quick{
+  opacity:1;
+}
+
+.product-card h6{
+  margin-top:.75rem;
+  margin-bottom:.15rem;
+  font-weight:600;
+}
+
+.product-card .price{
+  font-weight:700;
+}
+
+.tag{
+  position:absolute;
+  top:10px;
+  left:10px;
+  background:#111;
+  color:#fff;
+  font-size:.7rem;
+  padding:4px 8px;
+  border-radius:6px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+}
+
+/* ================= PROMO ================= */
+.promo{
+  background:linear-gradient(
+    135deg,
+    #1a1a1a,
+    #3a2a1a
+  );
+  border-radius:24px;
+  margin-left:1rem;
+  margin-right:1rem;
+}
+
+/* ================= SWATCHES ================= */
+.swatch{
+  width:28px;
+  height:28px;
+  border-radius:50%;
+  border:2px solid #fff;
+  box-shadow:0 0 0 1px #ddd;
+  cursor:pointer;
+  display:inline-block;
+}
+
+.swatch.active{
+  box-shadow:0 0 0 2px #111;
+}
+
+/* ================= CART ================= */
+.cart-thumb{
+  width:90px;
+  height:90px;
+  object-fit:cover;
+}
+
+/* ================= FOOTER ================= */
+footer h6{
+  font-size:.85rem;
+  letter-spacing:.15em;
+  text-transform:uppercase;
+  margin-bottom:1rem;
+}
+
+/* ================= ACCORDION ================= */
+details.acc-item{
+  border-bottom:1px solid #eee;
+  padding:14px 0;
+}
+
+details.acc-item > summary{
+  list-style:none;
+  cursor:pointer;
+  font-weight:600;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+details.acc-item > summary::-webkit-details-marker{
+  display:none;
+}
+
+details.acc-item > summary::after{
+  content:'+';
+  font-size:1.25rem;
+  color:#888;
+}
+
+details.acc-item[open] > summary::after{
+  content:'−';
+}
+
+details.acc-item > div{
+  padding-top:10px;
+  color:#666;
+  font-size:.9rem;
+}
+
+/* ================= SIMPLE NAV ================= */
+.nav-simple{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  padding:18px 0;
+  flex-wrap:wrap;
+  gap:1rem;
+}
+
+.nav-simple .links{
+  display:flex;
+  gap:1.5rem;
+  flex-wrap:wrap;
+}
+
+.nav-simple .links a{
+  color:#111;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.nav-simple .links a.active{
+  border-bottom:2px solid #111;
+}
+
+.nav-simple .icons{
+  display:flex;
+  gap:1rem;
+  align-items:center;
+}
+
+.nav-simple .icons a{
+  color:#111;
+  text-decoration:none;
+  font-size:1.15rem;
+  position:relative;
+}
+
+.cart-badge{
+  position:absolute;
+  top:-6px;
+  right:-10px;
+  background:#111;
+  color:#fff;
+  border-radius:999px;
+  font-size:.65rem;
+  padding:1px 6px;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width:768px){
+
+  .hero{
+    padding:3rem 0;
+  }
+
+  .hero-badge{
+    left:12px;
+    bottom:12px;
+  }
+
+  .promo{
+    margin:0;
+    border-radius:0;
+  }
+}
+
+/* ================= GOOGLE FONTS ================= */
+@import url(
+'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap'
+);
